@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Bug Museum: software disasters you can run yourself</title>
+    <meta name="description" content="A museum of famous software disasters, from Ariane 5 to left-pad, where every exhibit is interactive. Trigger the real bug, then apply the fix.">
+    <meta name="theme-color" content="#0f0d0b">
+    <meta property="og:title" content="The Bug Museum">
+    <meta property="og:description" content="Real software disasters. Run them yourself.">
+    <meta property="og:image" content="https://mudit2308.github.io/bug-museum/docs/preview.png">
+    <meta property="og:url" content="https://mudit2308.github.io/bug-museum/">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="brand" href="#/" aria-label="The Bug Museum, lobby">
+        <img src="icon.svg" width="30" height="30" alt="">
+        <span>The Bug Museum</span>
+      </a>
+      <nav class="top-nav" aria-label="Main">
+        <a href="#/" data-nav="lobby">Lobby</a>
+        <a href="#/exhibit/ariane-5" data-nav="tour">Start the tour</a>
+        <a href="https://github.com/mudit2308/bug-museum" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="foot">
+      <p>Built by <a href="https://github.com/mudit2308" target="_blank" rel="noopener">Mudit Pathak</a>. Every exhibit cites its sources. Simulations are simplified to show the bug clearly; where a number is illustrative, the exhibit says so.</p>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
